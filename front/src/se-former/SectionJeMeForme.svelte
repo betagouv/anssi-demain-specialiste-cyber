@@ -11,18 +11,18 @@
 
     <div class="formations">
       <dsfr-card
-        title="SensCyber"
+        title="SecNumAcadémie"
         has-description
-        description="L'e-sensibilisation gratuite de Cybermalveillance.gouv.fr. Trois modules (comprendre, agir, transmettre) pour connaître les cyberattaques les plus courantes et adopter les bons réflexes, avec un quiz à la fin de chaque chapitre."
+        description="Le MOOC de l'ANSSI fait peau neuve : des parcours sur trois niveaux, de la découverte à l'approfondissement, avec une attestation de réussite à la clé."
         has-detail-end
-        detail-end="www.cybermalveillance.gouv.fr"
+        detail-end="secnumacademie.gouv.fr"
         has-badge
-        href="https://www.cybermalveillance.gouv.fr/sens-cyber"
+        href="https://secnumacademie.gouv.fr"
         blank
         size="md"
         horizontal
         horizontal-proportion="tier"
-        src="/assets/images/se-former/illustration-logo-senscyber.avif"
+        src="/assets/images/se-former/illustration-logo-secnum.avif"
         enlarge
       >
         <dsfr-badges-group
@@ -55,18 +55,18 @@
       </dsfr-card>
 
       <dsfr-card
-        title="SecNumAcadémie"
+        title="SensCyber"
         has-description
-        description="Le MOOC de l'ANSSI fait peau neuve : des parcours sur trois niveaux, de la découverte à l'approfondissement, avec une attestation de réussite à la clé."
+        description="L'e-sensibilisation gratuite de Cybermalveillance.gouv.fr. Trois modules (comprendre, agir, transmettre) pour connaître les cyberattaques les plus courantes et adopter les bons réflexes, avec un quiz à la fin de chaque chapitre."
         has-detail-end
-        detail-end="secnumacademie.gouv.fr"
+        detail-end="www.cybermalveillance.gouv.fr"
         has-badge
-        href="https://secnumacademie.gouv.fr"
+        href="https://www.cybermalveillance.gouv.fr/sens-cyber"
         blank
         size="md"
         horizontal
         horizontal-proportion="tier"
-        src="/assets/images/se-former/illustration-logo-secnum.avif"
+        src="/assets/images/se-former/illustration-logo-senscyber.avif"
         enlarge
       >
         <dsfr-badges-group
