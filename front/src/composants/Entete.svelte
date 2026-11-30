@@ -58,7 +58,7 @@
   const menuNavigation: MenuItem[] = $derived([
     {
       id: 'la-cybersecurite',
-      label: 'Qu’est-ce que la cybersécurité ?',
+      label: 'Qu’est-ce que la cybersécurité\u00A0?',
       type: 'link',
       href: '/la-cybersecurite',
       active: cheminCourant === '/la-cybersecurite',
@@ -193,6 +193,7 @@
       font-size: 0.875rem;
       line-height: 1.5rem;
       padding: 1rem;
+      height: 100%;
 
       &:hover {
         background-color: var(--background-alt-yellow-moutarde-hover);
