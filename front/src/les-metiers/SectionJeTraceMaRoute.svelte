@@ -100,7 +100,7 @@
     {
       titre: 'Campus Cyber Évolution',
       description:
-        "Une carte des formations, des offres d'emploi et des ressources pour trouver sa voie dans la cybersécurité.",
+        "Une carte des formations, des stages, des offres d'emploi et des ressources pour trouver sa voie dans la cybersécurité.",
       href: 'https://evolution.campuscyber.fr/',
       src: '/assets/images/les-metiers/illustration-campus-cyber-evolution.avif',
       detail: 'Campus Cyber',
