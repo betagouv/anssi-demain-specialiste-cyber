@@ -13,7 +13,7 @@
     {
       date: '1918',
       titre: 'Le Radiogramme de la Victoire',
-      description: `L'officier Georges Painvain perce les codes allemands, ce qui aide la France à contre-attaquer.`,
+      description: `L'officier Georges Painvin perce les codes allemands, ce qui aide la France à contre-attaquer.`,
     },
     {
       date: 'Seconde Guerre mondiale',

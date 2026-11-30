@@ -31,8 +31,8 @@
       <header class="intro">
         <h2 class="fr-h3">Télécharger les ressources</h2>
         <p class="fr-text--lg">
-          Deux ressources réalisées par l'ANSSI et le ministère de l'Éducation nationale et de la jeunesse pour
-          comprendre les enjeux de la cybersécurité et les aborder en classe.
+          Deux ressources réalisées par l'ANSSI et le ministère de l'Éducation nationale pour comprendre les enjeux de
+          la cybersécurité et les aborder en classe.
         </p>
       </header>
 

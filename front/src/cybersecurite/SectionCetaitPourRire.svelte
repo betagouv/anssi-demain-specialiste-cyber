@@ -12,12 +12,12 @@
 
   const cartes: Carte[] = [
     {
-      titre: 'Devenir hacker éthique',
-      description: `Comprendre comment on attaque pour mieux défendre, c'est le cœur des métiers de la cybersécurité. La différence entre un pirate et un hacker éthique tient en un mot\u00A0: l'autorisation. Les challenges de type CTF, les compétitions comme Passe ton Hack d'abord ou les programmes de recherche de failles encadrés te permettent de tester tes compétences en toute légalité, et peuvent même t'ouvrir des portes.`,
-    },
-    {
       titre: 'Prévenir un adulte',
       description: `Parles-en à un professeur ou au référent numérique de ton établissement, qui la signalera. C'est la divulgation responsable\u00A0: exactement ce que font les hackers éthiques.`,
+    },
+    {
+      titre: 'Devenir hacker éthique',
+      description: `Comprendre comment on attaque pour mieux défendre, c'est le cœur des métiers de la cybersécurité. La différence entre un pirate et un hacker éthique tient en un mot\u00A0: l'autorisation. Les challenges de type CTF, les compétitions comme Passe ton Hack d'abord ou les programmes de recherche de failles encadrés te permettent de tester tes compétences en toute légalité, et peuvent même t'ouvrir des portes.`,
     },
   ];
 
@@ -68,7 +68,7 @@
       id: 'loi-6',
       label: `«\u00A0Je revends juste des comptes et des fichiers que d'autres ont volés.\u00A0»`,
       contenu: [
-        `Recel de données volées, souvent en lien avec des réseaux criminels qui recrutent des jeunes pour faire le sale travail. Ce sont eux qui sont identifiés en premier.`,
+        `Recel de données volées, souvent en lien avec des réseaux criminels qui recrutent des jeunes pour faire le sale travail. Ce sont eux qui sont identifiés en premier (321-1 du Code pénal jusqu'à 5 ans et 375 000 €).`,
       ],
     },
     {
@@ -122,7 +122,7 @@
         <h3 class="fr-h6">Bon à savoir</h3>
         <dsfr-highlight>
           <p slot="text">
-            La loi s'applique aussi aux mineurs&nbsp;: dès 13 ans, on peut être poursuivi, avec des peines en principe
+            La loi s'applique aussi aux mineurs&nbsp;: dès 13 ans, on peut être sanctionné, avec des peines en principe
             réduites de moitié et une préférence pour les mesures éducatives. Dans la pratique, une affaire peut tout de
             même avoir des suites concrètes&nbsp;: garde à vue, saisie du matériel, sanction dans l'établissement,
             dommages à rembourser par les parents. Une condamnation peut aussi compliquer l'accès aux métiers de la
