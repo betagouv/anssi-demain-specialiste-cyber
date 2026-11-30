@@ -115,8 +115,6 @@
             has-description
             description={profil.description}
             has-header-badge
-            has-detail-start
-            detail-start={profil.temoignage}
             size="md"
             src={profil.image}
             href={profil.href}
