@@ -10,68 +10,20 @@
   import { onMount } from 'svelte';
   import Fiche, { type Menu } from '../composants/Fiche.svelte';
   import Heros from '../composants/Heros.svelte';
-  import { accentPourFamille, slugifie } from '../les-metiers/familleMetier.type';
+  import { accentPourFamille, slugifie, type FamilleMetier } from '../les-metiers/familleMetier.type';
 
-  type Témoignage = {
-    nom: string;
-    femme: boolean;
-    lien: string;
-  };
-
-  type Fonction = {
-    id: number;
-    nom: string;
-    missionPrincipale: string;
-    lien: string;
-    témoignage: Témoignage;
-  };
-
-  type Rôle = {
-    nom: string;
-    description: string;
-  };
-
-  type Profil = {
-    id: number;
-    titre: string;
-    description: string;
-    liens: {
-      illustration: string;
-    };
-  };
-
-  type RessourceAssociée = {
-    id: number;
-    titre: string;
-    description: string;
-    urlIllustration: string;
-    lienExterne: string;
-  };
-
-  type FamilleDeMétier = {
-    code: string;
-    titre: string;
-    sousTitre: string;
-    description: string;
-    rôles: Rôle[];
-    profils: Profil[];
-    fonctions: Fonction[];
-    ressourcesAssociées: RessourceAssociée[];
-  };
-
-  let famille: FamilleDeMétier | undefined = $state(undefined);
-  let toutesFamilles: FamilleDeMétier[] = $state([]);
+  let famille: FamilleMetier | undefined = $state(undefined);
+  let toutesFamilles: FamilleMetier[] = $state([]);
   let chargementEnCours = $state(true);
   const autresFamilles = $derived(toutesFamilles.filter((f) => f.code !== famille?.code));
-  const numeroFamille = $derived(famille ? toutesFamilles.findIndex((f) => f.code === famille!.code) + 1 : 0);
 
   onMount(async () => {
     const morceaux = window.location.pathname.split('/');
     const code = morceaux[morceaux.length - 1];
-    const reponse = await axios.get<FamilleDeMétier>(`/api/familles-metier/${code}`);
+    const reponse = await axios.get<FamilleMetier>(`/api/familles-metier/${code}`);
     famille = reponse.data;
 
-    const reponseTous = await axios.get<FamilleDeMétier[]>('/api/familles-metier');
+    const reponseTous = await axios.get<FamilleMetier[]>('/api/familles-metier');
     toutesFamilles = reponseTous.data;
     chargementEnCours = false;
   });
@@ -128,7 +80,7 @@
     <p class="hero-chapeau texte-article-lg" slot="description">{famille.sousTitre}</p>
 
     <div class={['hero-illustration', accentPourFamille(famille.code)]} slot="illustration">
-      <span class="hero-numero">{numeroFamille}</span>
+      <span class="hero-numero">{famille.numéro}</span>
     </div>
   </Heros>
 
