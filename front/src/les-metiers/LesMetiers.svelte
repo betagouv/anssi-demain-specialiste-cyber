@@ -33,6 +33,7 @@
   };
 
   let categorieActive: Categorie = $state('je-me-repere');
+  let filtrerFemmes = $state(false);
 
   const fonctionnalitesOnisep: Fonctionnalite[] = [
     {
@@ -89,8 +90,16 @@
 
   async function synchroniseDepuisLeHash(): Promise<void> {
     const hash = window.location.hash.substring(1);
+    if (hash === 'j-ecoute-les-pros-femmes') {
+      categorieActive = 'j-ecoute-les-pros';
+      filtrerFemmes = true;
+      await tick();
+      document.getElementById('j-ecoute-les-pros')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      return;
+    }
     if (estUneCategorie(hash)) {
       categorieActive = hash;
+      filtrerFemmes = false;
       await tick();
       document.getElementById(hash)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
@@ -149,7 +158,7 @@
   {:else if categorieActive === 'j-explore'}
     <SectionJExplore />
   {:else if categorieActive === 'j-ecoute-les-pros'}
-    <SectionJEcouteLesPros />
+    <SectionJEcouteLesPros filtrerFemmesParDefaut={filtrerFemmes} />
   {:else if categorieActive === 'je-trace-ma-route'}
     <SectionJeTraceMaRoute />
   {/if}
@@ -174,7 +183,7 @@
         slot="buttonsgroup"
         label="Découvrir les portraits féminins"
         markup="a"
-        href="#j-ecoute-les-pros"
+        href="#j-ecoute-les-pros-femmes"
         kind="secondary"
       ></dsfr-button>
     </dsfr-card>

@@ -4,11 +4,13 @@
   import { compteFonctionsParFamille, famillesUniques, type FonctionMetier } from './fonctionMetier.type';
   import { fonctionsMetierStore } from './stores/fonctionsMetier.store';
 
+  let { filtrerFemmesParDefaut = false }: { filtrerFemmesParDefaut?: boolean } = $props();
+
   let chargementEnCours = $state(false);
   let erreurChargement = $state(false);
   let fonctions: FonctionMetier[] = $state([]);
   let familleActive: string = $state('');
-  let filtreFemmes = $state(false);
+  let filtreFemmes = $state(filtrerFemmesParDefaut);
   let tagsGroupEl: HTMLElement | undefined = $state();
 
   fonctionsMetierStore.subscribe((valeur) => {
