@@ -75,7 +75,7 @@
 <div class="accueil">
   <dsfr-container>
     <div class="approuve">
-      <h2>Déjà testé et approuvé par des centaines d’enseignants auprès de 210 000 élèves</h2>
+      <h2>Déjà testé et approuvé par des centaines d’enseignants auprès de 230 000 élèves (depuis 2023)</h2>
       <p class="fr-text--lg">
         Imaginé par le laboratoire d’innovation de l’ANSSI et co-construit avec le ministère de l’Education nationale et
         l’association Open Serious Game, CyberEnJeux est un dispositif pédagogique innovant permettant de former des
