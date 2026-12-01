@@ -79,7 +79,7 @@
     },
     {
       id: 'dispositifs-phares',
-      label: 'Dispositifs Phares',
+      label: 'Dispositifs clés',
       type: 'menu',
       collapsable: true,
       collapseId: 'dispositifs-phares',
