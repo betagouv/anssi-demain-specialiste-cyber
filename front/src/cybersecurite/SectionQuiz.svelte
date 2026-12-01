@@ -215,7 +215,7 @@
               label="S'entraîner en ligne"
               kind="primary"
               markup="a"
-              href="https://demainspecialiste.cyber.gouv.fr/"
+              href="/se-former"
               hasIcon="true"
               icon="arrow-right-line"
               iconPlace="right"
