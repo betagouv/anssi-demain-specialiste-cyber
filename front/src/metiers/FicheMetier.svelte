@@ -91,6 +91,7 @@
   const zeroWidthSpace = '\u200B';
   const titre = $derived.by(() => (metier ? metier.titre.trim().replace('/', `/${zeroWidthSpace}`) : ''));
   const formations = $derived.by(() => (metier ? metier.formationsCibles.join(', ') : ''));
+  const vid = { src: '', title: '', attributes: {} };
 </script>
 
 {#if metier}
@@ -183,7 +184,7 @@
         <h2>Témoignage{videosSousTitrees.length > 1 ? 's' : ''}</h2>
         <div class="videos">
           {#each videosSousTitrees as { video, sousTitre }, index (index)}
-            <dsfr-content type="video">
+            <dsfr-content type="video" {vid}>
               <video slot="video" controls crossorigin="anonymous">
                 <source src={video} type="video/mp4" />
                 <track default kind="captions" srclang="fr" label="Français" src={sousTitre} />
