@@ -192,7 +192,7 @@
         </p>
         <p>Et il n'y a pas que les bac + 5&nbsp;: les diplômés de bac + 2 et bac + 3 sont tout autant recherchés.</p>
         <dsfr-link
-          label="Voir les offres d'emploi sur Campus Cyber"
+          label="Voir les offres d'emploi sur la plateforme Evolution du Campus Cyber"
           href="https://evolution.campuscyber.fr/emplois"
           size="md"
           blank
@@ -229,7 +229,7 @@
           <dsfr-card
             title="17 %"
             has-description
-            description="offres d'emploi en cybersécurité en 2024, soit + 49% en 5 ans"
+            description="des professionnels de la cybersécurité sont des femmes"
             has-detail-end
             detail-end="Source : Cyberscope 2024"
             size="sm"
