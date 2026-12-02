@@ -8,6 +8,7 @@
 
 <dsfr-search
   inputId="recherche"
+  inputLabel={miseEnAvant}
   class="recherche-textuelle"
   type="search"
   placeholder={miseEnAvant}
