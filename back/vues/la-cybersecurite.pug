@@ -1,7 +1,7 @@
 extends fragments/base
 
 block variables
-  - var titrePage = "Qu'est-ce que la cybersécurité ?"
+  - var titrePage = "Qu'est-ce que la cybersécurité\u00A0?"
   - var descriptionPage = "Pirates, rançongiciels, mots de passe, codes secrets… En 10 minutes, comprends comment est protégé le monde numérique, qui l'attaque et pourquoi ça pourrait devenir ton métier."
   - var classePage = "page-la-cybersecurite"
   - var ariane = []
@@ -13,7 +13,7 @@ block heros
         variant= "clair"
         ariane= ariane
     )
-        h1.titre-hero.titre-alternatif-xs(slot="titre") #{titrePage}
+        h1.titre-hero.titre-alternatif-xs(slot="titre") Qu'est-ce que la cyber<span>&shy;</span>sécurité&nbsp;?
         p.chapeau-hero.fr-text--lg(slot="description") #{descriptionPage}
         .actions-hero
             dsfr-button(
