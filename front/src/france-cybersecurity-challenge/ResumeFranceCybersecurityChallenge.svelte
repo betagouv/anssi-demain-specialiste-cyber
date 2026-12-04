@@ -128,7 +128,7 @@
 
     lab-anssi-carrousel-tuiles {
       display: block;
-      margin-top: 3rem;
+      margin-block: 3rem;
     }
   }
 
