@@ -7,7 +7,7 @@
 
   const indices: Indice[] = [
     {
-      passage: '+33 7 56 **** 18',
+      passage: '+33\u00A07\u00A056\u00A0****\u00A018',
       titre: 'Numéro inconnu',
       explication: `Un vrai service t'écrit rarement depuis un numéro de portable classique. Vérifie toujours qui écrit.`,
     },
@@ -198,7 +198,11 @@
 
   .pieges {
     background-color: var(--background-alt-purple-glycine);
-    padding: 1.5rem;
+    padding: 1rem;
+
+    @include a-partir-de(md) {
+      padding: 1.5rem;
+    }
 
     @include a-partir-de(lg) {
       padding: 2.5rem 2.5rem 1.5rem;
@@ -229,8 +233,12 @@
     background-color: var(--background-default-grey);
     border: 1px solid var(--border-default-grey);
     border-radius: 0.5rem;
-    padding: 1.5rem;
+    padding: 1rem;
     margin-block-end: 1.5rem;
+
+    @include a-partir-de(md) {
+      padding: 1.5rem;
+    }
   }
 
   .entete {
