@@ -7,7 +7,7 @@
     "url": "https://github.com/betagouv/anssi-demain-specialiste-cyber.git"
   },
   "engines": {
-    "node": "26.13.1"
+    "node": "26.14.0"
   },
   "devEngines": {
     "packageManager": {
@@ -17,7 +17,7 @@
     },
     "runtime": {
       "name": "node",
-      "version": "26.13.1",
+      "version": "26.14.0",
       "onFail": "download"
     }
   },
