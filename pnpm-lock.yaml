@@ -239,10 +239,10 @@ importers:
     dependencies:
       '@aws-sdk/client-s3':
         specifier: ^3.1143.0
-        version: 3.1182.0
+        version: 3.1184.0
       '@aws-sdk/credential-providers':
         specifier: ^3.1143.0
-        version: 3.1182.0
+        version: 3.1184.0
       '@lab-anssi/lib':
         specifier: ^3.0.0
         version: 3.2.2(debug@4.4.3(supports-color@8.1.1))(express@5.3.0(supports-color@8.1.1))(supports-color@8.1.1)
@@ -414,8 +414,8 @@ packages:
     resolution: {integrity: sha512-J2L1/AdkQOyAEt440r+U4vdh3UcyDk+ybwGd0hWLTNCbS+t2TykGcp3/tNK2H8zHjIzsrsF2B/5YiGCt5tl5yA==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/client-s3@3.1182.0':
-    resolution: {integrity: sha512-Q7/gY5zuFd3/J7WVlivzVNYP9WHcbKVbsAT4rpoF8H2QAEnVfDoBMKth5i8hXQ/WkVJ9M8Obs1Zt6VaCYbaloQ==}
+  '@aws-sdk/client-s3@3.1184.0':
+    resolution: {integrity: sha512-pRLgde7S+erh1XIol1JrUVzSvIWufALwnEU/eWdOQ/l1Rx+rlYVkHQMsEpFHbSld3r2I7PDuiCF7bXkvVUY9mg==}
     engines: {node: '>=20.0.0'}
 
   '@aws-sdk/core@3.981.2':
@@ -458,8 +458,8 @@ packages:
     resolution: {integrity: sha512-AKaUwpy1wPN3B/byFWuvL6v+Qk8Gm840InZJw/bA1A+ciCL3zkzBUyEgxdeghJPEe79VKLs6BvbME74MQa3YKg==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/credential-providers@3.1182.0':
-    resolution: {integrity: sha512-Zjm/1H9AITUZ0jLXz3nMBW5eWekDLaqjdWGBjnbFTChB/z6hUVKL7+n6tIFKFLk7sVGkgYw7bBW11GKxpglYuw==}
+  '@aws-sdk/credential-providers@3.1184.0':
+    resolution: {integrity: sha512-EOTJ8dNvsH1Tjy6LYfZJ00SQLOuGb+NIqUFCUHN6xaFRfssUCp9i9yxjouYpa/DI+9sW/4RLwlHgncLe6Nq8hA==}
     engines: {node: '>=20.0.0'}
 
   '@aws-sdk/middleware-sdk-s3@3.972.92':
@@ -2898,6 +2898,7 @@ packages:
   glob@13.0.6:
     resolution: {integrity: sha512-Wjlyrolmm8uDpm/ogGyXZXb1Z+Ca2B8NbJwqBVg0axK9GbBeoS7yGV6vjXnYdGm6X53iehEuxxbyiKp8QmN4Vw==}
     engines: {node: 18 || 20 || >=22}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   globals@16.5.0:
     resolution: {integrity: sha512-c/c15i26VrJ4IRt5Z89DnIzCGDn9EcebibhAOjw5ibqEHsE1wLUgkPn9RDmNcUKyU87GeaL633nyJ+pplFR2ZQ==}
@@ -4916,7 +4917,7 @@ snapshots:
       '@smithy/types': 4.20.0
       tslib: 2.9.1
 
-  '@aws-sdk/client-s3@3.1182.0':
+  '@aws-sdk/client-s3@3.1184.0':
     dependencies:
       '@aws-sdk/checksums': 3.1002.7
       '@aws-sdk/core': 3.981.2
@@ -5033,7 +5034,7 @@ snapshots:
       '@smithy/types': 4.20.0
       tslib: 2.9.1
 
-  '@aws-sdk/credential-providers@3.1182.0':
+  '@aws-sdk/credential-providers@3.1184.0':
     dependencies:
       '@aws-sdk/core': 3.981.2
       '@aws-sdk/credential-provider-cognito-identity': 3.972.85
