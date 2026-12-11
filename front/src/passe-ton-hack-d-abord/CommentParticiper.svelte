@@ -69,14 +69,6 @@
       text-align: center;
       width: 100%;
     }
-
-    .action {
-      width: 100%;
-
-      dsfr-button {
-        width: 100%;
-      }
-    }
   }
 
   .etapes {
