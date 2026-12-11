@@ -245,7 +245,7 @@ importers:
         version: 3.1182.0
       '@lab-anssi/lib':
         specifier: ^3.0.0
-        version: 3.2.2(debug@4.4.3(supports-color@8.1.1))(express@5.3.0(supports-color@8.1.1))(supports-color@8.1.1)
+        version: 3.3.0(debug@4.4.3(supports-color@8.1.1))(express@5.3.0(supports-color@8.1.1))(supports-color@8.1.1)
       '@sentry/node':
         specifier: ^10.43.0
         version: 10.78.0(@opentelemetry/core@2.12.0(@opentelemetry/api@1.9.1))(supports-color@8.1.1)
@@ -1203,10 +1203,17 @@ packages:
   '@kwsites/promise-deferred@1.1.1':
     resolution: {integrity: sha512-GaHYm+c0O9MjZRu0ongGBRbinu8gVAMd2UZjji6jVmqKtZluZnptXGWhz1E8j8D2HJ3f/yMxKAUC0b+57wncIw==}
 
-  '@lab-anssi/lib@3.2.2':
-    resolution: {integrity: sha512-zrYAfEygEMx7QXHQFopXoIMA5UsGB3zrPmjBSc0zc2teebE8BzpQFI9dDM5Czq2jVEWoFYrH9uRzjzrOG38dGw==}
+  '@lab-anssi/lib@3.3.0':
+    resolution: {integrity: sha512-4jl6kDyxGs+O+XELADrTa/P8vqFJzubEjcfBzSHyNNc4sTCmMug7T+NDvkALnTlVbgjZ12xsNLHH6IgH9UGWLQ==}
     peerDependencies:
+      '@axe-core/playwright': '>=4.10.0'
+      '@playwright/test': '>=1.50.0'
       express: ~5.2.1
+    peerDependenciesMeta:
+      '@axe-core/playwright':
+        optional: true
+      '@playwright/test':
+        optional: true
 
   '@lab-anssi/ui-kit@2.2.1':
     resolution: {integrity: sha512-iB6XUToI/OGjic6D9qR3u3jHqdcH66MohEbbKAIwYXgyUUnkTkgOAZBFkSGGQqQrWStc5R/jMCE7hm9myAU2tg==}
@@ -2898,6 +2905,7 @@ packages:
   glob@13.0.6:
     resolution: {integrity: sha512-Wjlyrolmm8uDpm/ogGyXZXb1Z+Ca2B8NbJwqBVg0axK9GbBeoS7yGV6vjXnYdGm6X53iehEuxxbyiKp8QmN4Vw==}
     engines: {node: 18 || 20 || >=22}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   globals@16.5.0:
     resolution: {integrity: sha512-c/c15i26VrJ4IRt5Z89DnIzCGDn9EcebibhAOjw5ibqEHsE1wLUgkPn9RDmNcUKyU87GeaL633nyJ+pplFR2ZQ==}
@@ -5837,7 +5845,7 @@ snapshots:
 
   '@kwsites/promise-deferred@1.1.1': {}
 
-  '@lab-anssi/lib@3.2.2(debug@4.4.3(supports-color@8.1.1))(express@5.3.0(supports-color@8.1.1))(supports-color@8.1.1)':
+  '@lab-anssi/lib@3.3.0(debug@4.4.3(supports-color@8.1.1))(express@5.3.0(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
       axios: 1.20.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       express: 5.3.0(supports-color@8.1.1)
