@@ -36,7 +36,7 @@
     "cookie-session": "^2.1.1",
     "date-fns": "^4.4.0",
     "express": "^5.2.1",
-    "helmet": "^8.3.0",
+    "helmet": "^9.0.0",
     "jsonwebtoken": "^9.0.3",
     "knex": "^3.3.0",
     "multer": "^2.4.0",
