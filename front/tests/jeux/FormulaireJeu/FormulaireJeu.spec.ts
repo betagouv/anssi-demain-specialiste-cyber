@@ -319,7 +319,7 @@ describe('Le formulaire de dépose de jeu', () => {
 
         await etapeSuivante();
 
-        const thematiques = await findByRoleDeep('group');
+        const thematiques = await findByRoleDeep('group', { name: 'Thématiques' });
         expect(thematiques).toBeDefined();
       });
 
@@ -646,7 +646,7 @@ describe('Le formulaire de dépose de jeu', () => {
       const champCategorie = await findByRoleDeep('combobox', {
         name: 'Catégorie',
       });
-      const groupThematiques = await findByRoleDeep('group');
+      const groupThematiques = await findByRoleDeep('group', { name: 'Thématiques' });
       const champDescription = await findByRoleDeep('textbox', {
         name: 'Description Présenter le jeu et son fonctionnement en quelques lignes.',
       });
@@ -784,7 +784,7 @@ describe('Le formulaire de dépose de jeu', () => {
       const champCategorie = await findByRoleDeep('combobox', {
         name: 'Catégorie',
       });
-      const groupThematiques = await findByRoleDeep('group');
+      const groupThematiques = await findByRoleDeep('group', { name: 'Thématiques' });
       const champDescription = await findByRoleDeep('textbox', {
         name: 'Description Présenter le jeu et son fonctionnement en quelques lignes.',
       });
