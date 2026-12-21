@@ -23,7 +23,7 @@
         <div class="parcours-etape">
           <span class="parcours-numero">2</span>
           <p>
-            Connecte-toi à <strong>ton compte Pix</strong> ou crée-le gratuitement.
+            Connecte-toi à <strong>ton compte Pix</strong> existant (via ton ENT, ton identifiant ou ton mail).
           </p>
         </div>
         <hr />
