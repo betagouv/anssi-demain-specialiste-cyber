@@ -29,7 +29,7 @@
     "jsdom": "^31.0.0",
     "prettier": "^3.9.9",
     "prettier-plugin-svelte": "^4.1.1",
-    "sass": "^1.105.1",
+    "sass": "^2.0.0",
     "svelte": "5.61.0",
     "svelte-check": "^4.7.6",
     "ts-jest": "^29.4.14",
