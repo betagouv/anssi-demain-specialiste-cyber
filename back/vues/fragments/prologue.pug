@@ -8,6 +8,11 @@ link(
     rel="stylesheet"
     nonce= nonce
 )
+link(
+    href=`https://lab-anssi-ui-kit-prod-s3-assets.cellar-c2.services.clever-cloud.com/${versionUIKit}/dsfr-icons.css`
+    rel="stylesheet"
+    nonce= nonce
+)
 if sentry
     script(type="module" src=`/${scriptSentry}` data-sentry-dsn=`${sentry.dsn}` data-sentry-environnement=`${sentry.environnement}` id="script-sentry")
 

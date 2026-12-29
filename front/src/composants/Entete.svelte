@@ -26,6 +26,7 @@
 </script>
 
 <script lang="ts">
+  import SuiteCyber from '@lab-anssi/ui-kit/composants/SuiteCyber.svelte';
   import { onMount } from 'svelte';
   import { MediaQuery } from 'svelte/reactivity';
   import { TITRE_DSC_SECABLE } from '../constantes';
@@ -45,7 +46,7 @@
     cheminCourant = window.location.pathname;
   });
 
-  const estPlusPetitQueBureauMediaQuery = new MediaQuery('max-width: 992px');
+  const estPlusPetitQueBureauMediaQuery = new MediaQuery('width < 62em');
   const estPlusPetitQueBureau = $derived(estPlusPetitQueBureauMediaQuery.current);
   const lienCyberEnJeux: MenuItem = $derived({
     id: 'cyber-en-jeux',
@@ -154,6 +155,10 @@
   ]);
 </script>
 
+{#snippet suiteCyber()}
+  <SuiteCyber sourceUtm="DemainSpécialisteCyber" />
+{/snippet}
+
 <dsfr-header
   id="entete"
   brandLogoTitle="Gouvernement"
@@ -171,8 +176,16 @@
   hasHeaderTag={false}
   hasSlotAfterNavigation={true}
 >
-  <dsc-zone-identification slot="toolLinks"></dsc-zone-identification>
-  <dsc-zone-identification slot="modalToolLinks"></dsc-zone-identification>
+  {#if !sansZoneIdentification}
+    <dsc-zone-identification slot="toolLinks"></dsc-zone-identification>
+    {#if !estPlusPetitQueBureau}
+      <div slot="toolLinks">{@render suiteCyber()}</div>
+    {/if}
+    <dsc-zone-identification slot="modalToolLinks"></dsc-zone-identification>
+  {/if}
+  {#if !sansNavigation && estPlusPetitQueBureau}
+    <div slot="beforenavbarbuttons">{@render suiteCyber()}</div>
+  {/if}
   <a slot="afternavigation" href={lienCyberEnJeux.href} class="lien-cyberenjeux">
     {lienCyberEnJeux.label}
   </a>
